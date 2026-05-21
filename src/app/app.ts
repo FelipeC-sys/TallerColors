@@ -1,12 +1,21 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { ColorBox } from './color-box/color-box';
+import { BotonesColor } from './botones-color/botones-color';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ColorBox, BotonesColor],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('colores-app');
+
+  colorActual = 'white';
+  nombreColor = 'Blanco';
+
+  actualizarColor(event:any){
+    this.colorActual = event.color;
+    this.nombreColor = event.nombre;
+  }
+
 }

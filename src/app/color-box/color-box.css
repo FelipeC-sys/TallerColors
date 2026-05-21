@@ -1,0 +1,7 @@
+.cuadro{
+width:180px;
+height:180px;
+border-radius:20px;
+margin:auto;
+transition:.5s;
+}
